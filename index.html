@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>COMERCIALIZADORA MARIPI</title>
+  <style>
+    /* Reset */
+    * {
+      margin: 0; padding: 0; box-sizing: border-box;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #121212;
+      color: #ddd;
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      background: #222;
+      padding: 20px;
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+    header svg {
+      width: 60px;
+      height: 60px;
+    }
+    header h1 {
+      color: #f5c518;
+      font-size: 1.8rem;
+      font-weight: bold;
+    }
+    nav {
+      background: #333;
+      display: flex;
+      justify-content: center;
+      padding: 10px 0;
+      gap: 30px;
+    }
+    nav a {
+      color: #ddd;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.1rem;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #f5c518;
+    }
+    main {
+      flex-grow: 1;
+      max-width: 1000px;
+      margin: 20px auto;
+      padding: 0 20px;
+    }
+    section {
+      margin-bottom: 40px;
+    }
+    h2 {
+      color: #f5c518;
+      margin-bottom: 15px;
+      border-bottom: 2px solid #f5c518;
+      padding-bottom: 5px;
+      font-weight: 700;
+    }
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+      gap: 20px;
+    }
+    .product-card {
+      background: #222;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(245,197,24,0.3);
+      text-align: center;
+    }
+    .product-card img {
+      max-width: 100%;
+      height: 140px;
+      object-fit: contain;
+      margin-bottom: 10px;
+      border-radius: 4px;
+      background: #111;
+      padding: 5px;
+    }
+    footer {
+      background: #222;
+      text-align: center;
+      padding: 15px 10px;
+      color: #888;
+      font-size: 0.9rem;
+    }
+    /* Contact form styles */
+    form {
+      background: #222;
+      padding: 20px;
+      border-radius: 8px;
+      max-width: 400px;
+    }
+    label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: 600;
+      color: #f5c518;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 12px;
+      border: none;
+      border-radius: 4px;
+      background: #333;
+      color: #ddd;
+      font-size: 1rem;
+      resize: vertical;
+    }
+    button {
+      background: #f5c518;
+      border: none;
+      color: #222;
+      padding: 10px 18px;
+      font-weight: 700;
+      cursor: pointer;
+      border-radius: 4px;
+      transition: background 0.3s;
+    }
+    button:hover {
+      background: #d4aa0d;
+    }
+    @media(max-width:600px){
+      nav {
+        flex-direction: column;
+        gap: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <!-- Logo SVG -->
+    <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-label="Logo Comercializadora Maripi">
+      <circle cx="50" cy="50" r="48" fill="#121212" stroke="#f5c518" stroke-width="4"/>
+      <text x="50%" y="54%" fill="#f5c518" font-size="36" font-weight="700" font-family="Arial" text-anchor="middle" alignment-baseline="middle">M</text>
+      <rect x="38" y="70" width="24" height="8" fill="#555" rx="2"/>
+    </svg>
+    <h1>COMERCIALIZADORA MARIPI</h1>
+  </header>
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#productos">Productos</a>
+    <a href="#mision-vision">Misión y Visión</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+  <main>
+    <section id="inicio">
+      <h2>Bienvenidos a Comercializadora Maripi</h2>
+      <p>Ubicados en Guadalajara, Jalisco, somos su proveedor confiable para maletas de viaje, mochilas, materiales para construcción, accesorios de plástico, maquinaria pequeña, herramientas y textiles de alta calidad.</p>
+      <p>Explore nuestro catálogo y descubra la mejor calidad y servicio para sus necesidades.</p>
+    </section>
+    <section id="productos">
+      <h2>Productos Destacados</h2>
+      <div class="products-grid">
+        <div class="product-card">
+          <img src="https://images.unsplash.com/photo-1529676468690-06a95ae90f3f?auto=format&fit=crop&w=400&q=60" alt="Maletas de viaje" />
+          <strong>Maletas de Viaje</strong>
+          <p>Resistentes y ligeras para todos tus viajes.</p>
+        </div>
+        <div class="product-card">
+          <img src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=400&q=60" alt="Mochilas" />
+          <strong>Mochilas</strong>
+          <p>Prácticas y cómodas para uso diario o viajes.</p>
+        </div>
+        <div class="product-card">
+          <img src="https://images.unsplash.com/photo-1572224242221-4265f4c06aa4?auto=format&fit=crop&w=400&q=60" alt="Materiales para construcción" />
+          <strong>Material para Construcción</strong>
+          <p>Calidad garantizada para tus proyectos.</p>
+        </div>
+        <div class="product-card">
+          <img src="https://images.unsplash.com/photo-1506368083636-9e4aa684b13f?auto=format&fit=crop&w=400&q=60" alt="Herramientas" />
+          <strong>Herramientas</strong>
+          <p>Equipamiento confiable para profesionales.</p>
+        </div>
+        <div class="product-card">
+          <img src="https://images.unsplash.com/photo-1517260911637-41bb976a52b8?auto=format&fit=crop&w=400&q=60" alt="Textiles" />
+          <strong>Textiles</strong>
+          <p>Tapetes, toallas y más para el hogar y trabajo.</p>
+        </div>
+      </div>
+    </section>
+    <section id="mision-vision">
+      <h2>Misión</h2>
+      <p>Proveer productos de alta calidad para viajes, construcción y uso cotidiano, garantizando satisfacción, innovación y accesibilidad a nuestros clientes en Guadalajara y todo México.</p>
+      <h2>Visión</h2>
+      <p>Ser la comercializadora líder en el mercado regional, reconocida por la excelencia en productos y atención al cliente, promoviendo crecimiento sostenible y confianza a largo plazo.</p>
+    </section>
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <p>¿Tienes dudas o quieres realizar un pedido? Contáctanos:</p>
+      <form onsubmit="event.preventDefault(); alert('Gracias por contactarnos, responderemos pronto.'); this.reset();">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" required />
+        <label for="email">Correo Electrónico:</label>
+        <input type="email" id="email" name="email" required />
+        <label for="mensaje">Mensaje:</label>
+        <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+        <button type="submit">Enviar</button>
+      </form>
+      <p style="margin-top:15px;">Ubicación: Guadalajara, Jalisco, México</p>
+    </section>
+  </main>
+  <footer>
+    &copy; 2025 Comercializadora Maripi | Todos los derechos reservados.
+  </footer>
+</body>
+</html>
